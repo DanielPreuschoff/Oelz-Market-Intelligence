@@ -223,12 +223,12 @@ Fünfter Explorationslauf (29.12.2026, Linse 5 „Angrenzende Kategorien“, zum
 | Neggst, pflanzliches Ei (Übernahme durch Greenforce) | Ingredient | 2026-12 | — | verworfen: Übernahme ohne neuen Befund zur Backfähigkeit |
 | Kokumesan / Kokumi-Peptide (Ferm Labs) | Ingredient | 2026-12 | — | wartet auf Funktion: Aroma |
 | Ohmsches Backen, Radiofrequenz-Erhitzung, Kaltplasma nach dem Backen | Verfahren | 2026-12 | — | verworfen: Reviews und Forschung ohne Frühphasen-Ereignis |
-| Thermostabile Popping Bobas von Zentis | Ingredient | 2027-01 | Textur & Mundgefühl, Prozessstabilität | Entwurf |
-| PuraMYL 440 von Avebe | Ingredient | 2027-01 | Prozessstabilität, Textur & Mundgefühl, Clean Label | Entwurf |
-| ILLEXAO EN 10 von AAK | Ingredient | 2027-01 | Rohstoffersatz, Prozessstabilität, Textur & Mundgefühl | Entwurf |
-| Creamilux von Nourish Ingredients | Ingredient | 2027-01 | Rohstoffersatz, Textur & Mundgefühl | Entwurf |
-| Eficacia Advanced von Nexira | Ingredient | 2027-01 | Clean Label, Prozessstabilität | Entwurf |
-| Andfoods Whip | Ingredient | 2027-01 | Textur & Mundgefühl, Rohstoffersatz | Entwurf |
+| Thermostabile Popping Bobas von Zentis | Ingredient | 2027-01 | Textur & Mundgefühl, Prozessstabilität | Veröffentlicht |
+| PuraMYL 440 von Avebe | Ingredient | 2027-01 | Prozessstabilität, Textur & Mundgefühl, Clean Label | Veröffentlicht |
+| ILLEXAO EN 10 von AAK | Ingredient | 2027-01 | Rohstoffersatz, Prozessstabilität, Textur & Mundgefühl | Veröffentlicht |
+| Creamilux von Nourish Ingredients | Ingredient | 2027-01 | Rohstoffersatz, Textur & Mundgefühl | Veröffentlicht |
+| Eficacia Advanced von Nexira | Ingredient | 2027-01 | Clean Label, Prozessstabilität | Veröffentlicht |
+| Andfoods Whip | Ingredient | 2027-01 | Textur & Mundgefühl, Rohstoffersatz | Veröffentlicht |
 | TasteNrich Harmony KOKU, Kokumi-Zutat (CJ BIO) | Ingredient | 2027-01 | — | verworfen: für herzhafte Rezepturen entwickelt; wäre außerdem ein Fall für „Aroma“ |
 | Vertis TVP mit ModulaSENSE (dsm-firmenich) | Ingredient | 2027-01 | — | verworfen: texturiertes Erbsenprotein, zu weit weg von Feingebäck |
 | NextCoa, kakaofreie Alternative (Voyage Foods / Cargill) | Ingredient | 2027-01 | — | verworfen: bisher nur in den USA verfügbar |

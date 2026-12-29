@@ -10,7 +10,7 @@
 | Harry-Brot | Harry-Brot GmbH | AT, DE | bread, toast, rolls | Dominant German toast/bread brand, strong AT presence |
 | Lieken | Lieken Urkorn / Lieken | AT, DE | bread, toast | Premium whole grain positioning |
 | Ölz | Rudolf Ölz Meisterbäcker | AT, CZ, SK, SI | croissants, pastry, sweet bakery | The client — tracked for self-awareness / benchmarking |
-| Gradski | Gradski mlin | SI | bread, flour | Slovenian market leader |
+| Gradski | Gradski mlin | SI | bread, flour | Unverified: no such company found (Dec 2026); probably Mlinotest d.d., Ajdovščina is meant, to be confirmed by Kai |
 | Penam | Penam a.s. | CZ, SK | bread, toast, pastry | Largest Czech industrial baker |
 | Delta Pekárny | Delta Pekárny a.s. | CZ | bread, rolls, pastry | Major Czech competitor |
 

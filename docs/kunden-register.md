@@ -304,48 +304,48 @@ seiner Liste. Weiter offen:
 | US | Walmart | Walmart bindet über 2.700 Restaurants in Express-Lieferung ein | Strategie | 2026-11-19 | 12/2026 | veröffentlicht |
 | US | Walmart | Walmart nutzt Zollrückerstattungen für 7.700 Preis-Rollbacks | Strategie | 2026-11-19 | 12/2026 | veröffentlicht |
 | US | Walmart | Walmart baut Drohnenlieferung mit Zipline auf 300 Standorte aus | Investition & Expansion | 2026-11-06 | 12/2026 | veröffentlicht |
-| AT | BILLA | BILLA plant 20 weitere Kaufleute-Märkte für 2027 | Investition & Expansion | 2026-12-10 | 01/2027 | Entwurf |
-| AT | SPAR | SPAR schließt weiteren Ausbau der Ebergassing-Logistik ab | Investition & Expansion | 2026-12-18 | 01/2027 | Entwurf |
-| AT | BILLA | BILLA PLUS holt bei Greenpeace Platz 1 für Bio-Backbox-Sortiment | Strategie | 2026-12-28 | 01/2027 | Entwurf |
-| AT | Hofer | Hofer betreibt bereits in über 30 Filialen neue SB-Kassen | Format & Fläche | 2026-12-18 | 01/2027 | Entwurf |
-| CH | Migros | Migros verkauft Mehrheit an Grossbäckerei Hug an Hug-Gruppe zurück | Investition & Expansion | 2026-12-19 | 01/2027 | Entwurf |
-| CH | Migros | Migros tritt Anfang 2027 der Einkaufsallianz Everest um Edeka bei | Strategie | 2026-12-23 | 01/2027 | Entwurf |
-| CH | Migros | Migros stellt 2027 den Preis an erste Stelle | Strategie | 2026-12-25 | 01/2027 | Entwurf |
-| CH | Coop | Coop kündigt weitere Preissenkungen für 2027 an | Strategie | 2026-12-25 | 01/2027 | Entwurf |
-| CH | Aldi | Aldi Suisse verschärft Tiefpreiskurs für das Jahr 2027 | Strategie | 2026-12-25 | 01/2027 | Entwurf |
-| CH | Lidl | Lidl Schweiz plant nächste Preissenkungsrunde für Januar 2027 | Strategie | 2026-12-25 | 01/2027 | Entwurf |
-| CH | Aldi | Aldi verpflichtet sich zur Förderung pflanzlicher Proteine | Strategie | 2026-12-16 | 01/2027 | Entwurf |
-| CZ | Penny | Penny eröffnet im Dezember sechs neue Märkte | Investition & Expansion | 2026-12-18 | 01/2027 | Entwurf |
-| CZ | BILLA | BILLA rollt neues Filialkonzept mit Aufbackgebäck weiter aus | Investition & Expansion | 2026-12-09 | 01/2027 | Entwurf |
-| DE | REWE | REWE richtet Feneberg-Übernahme nach Kartellbedenken neu aus | Investition & Expansion | 2026-12-15 | 01/2027 | Entwurf |
-| DE | Edeka | Edeka gibt Herzberger Bäckerei ab und bleibt Großkunde | Lieferkette | 2026-12-14 | 01/2027 | Entwurf |
-| DE | Netto Marken-Discount | Netto rollt Alnatura 2027 bundesweit aus | Strategie | 2026-12-03 | 01/2027 | Entwurf |
-| DE | Lidl | Schwarz Produktion baut TK-Logistik und Werk für 250 Mio. Euro aus | Investition & Expansion | 2026-12-16 | 01/2027 | Entwurf |
-| ES | Mercadona | Mercadona integriert Logifruit vollständig in den Konzern | Investition & Expansion | 2026-12-04 | 01/2027 | Entwurf |
-| FR | Carrefour | Carrefour Market rollt neues Frischekonzept auf 120 Märkte aus | Format & Fläche | 2026-12-06 | 01/2027 | Entwurf |
-| FR | Carrefour | Carrefour verlangt Yuka-Score auch von Markenartikeln | Strategie | 2026-12-09 | 01/2027 | Entwurf |
-| FR | Carrefour | Carrefour schließt Vierjahresabkommen mit FEEF für KMU ab | Strategie | 2026-12-08 | 01/2027 | Entwurf |
-| FR | E.Leclerc | E.Leclerc verlängert FEEF-Abkommen für KMU bis 2030 | Strategie | 2026-12-09 | 01/2027 | Entwurf |
-| HR | Tommy | Tommy schließt Börsengang ab und finanziert seine Expansion | Investition & Expansion | 2026-12-08 | 01/2027 | Entwurf |
-| HR | Studenac | Studenac erkennt 457,2 Mio. Euro Gläubigerforderungen an | Lieferkette | 2026-12-15 | 01/2027 | Entwurf |
-| HR | SPAR | Wettbewerbsbehörde AZTN prüft Lieferantenbeziehungen von Spar | Lieferkette | 2026-12-29 | 01/2027 | Entwurf |
-| HU | Aldi | Aldi will sein Sortiment nach dem Margenstopp wieder erweitern | Sortimentskonzept | 2026-12-04 | 01/2027 | Entwurf |
-| HU | Lidl | Lidl modernisiert Filialen und vergrößert die Backwarenflächen | Format & Fläche | 2026-12-16 | 01/2027 | Entwurf |
-| IT | Conad | Conad bindet Eigenmarken-Lieferketten an SBTi-Ziele | Strategie | 2026-12-17 | 01/2027 | Entwurf |
-| IT | Conad | Conad friert MDD-Preise für mindestens vier Monate ein | Strategie | 2026-12-18 | 01/2027 | Entwurf |
-| IT | Conad | Conad baut Eigenmarken-Architektur mit Armonia und Piacersi um | Strategie | 2026-12-18 | 01/2027 | Entwurf |
-| IT | Conad | Conad plant über 870 Mio. Euro Investitionen für das Jahr 2027 | Investition & Expansion | 2026-12-17 | 01/2027 | Entwurf |
-| RO | Kaufland | Kaufland plant für 2027 mindestens zehn neue Märkte in Rumänien | Investition & Expansion | 2026-12-27 | 01/2027 | Entwurf |
-| SI | Eurospin | Eurospin eröffnet im Dezember drei neue Märkte mit Backabteilung | Investition & Expansion | 2026-12-11 | 01/2027 | Entwurf |
-| SK | Coop Jednota | COOP Jednota baut Eigenmarken mit über 50 Neuheiten aus | Strategie | 2026-12-16 | 01/2027 | Entwurf |
-| SK | Lidl | Lidl nutzt Eigenmarken als Preis- und Qualitätshebel | Strategie | 2026-12-29 | 01/2027 | Entwurf |
-| UK | Lidl | Lidl rückt Backstation und Brotregal räumlich zusammen | Format & Fläche | 2026-12-08 | 01/2027 | Entwurf |
-| UK | Lidl | Lidl rollt abendliche Überschussabholung landesweit aus | Strategie | 2026-11-30 | 01/2027 | Entwurf |
-| UK | Marks & Spencer | M&S und Ocado bauen Food-Logistik und Schnelllieferung aus | Investition & Expansion | 2026-12-10 | 01/2027 | Entwurf |
-| UK | Marks & Spencer | M&S rückt bei Basisartikeln bis auf einen Penny an Tesco heran | Strategie | 2026-12-16 | 01/2027 | Entwurf |
-| UK | Waitrose | Waitrose baut Eigenmarken-Export auf 50 Auslandsmärkte aus | Investition & Expansion | 2026-12-07 | 01/2027 | Entwurf |
-| US | Walmart | Walmart beschleunigt Umbauten seiner Neighborhood Markets | Format & Fläche | 2026-12-15 | 01/2027 | Entwurf |
-| US | Costco | Costco steckt 489 Mio. Dollar Zollrückerstattung in Preise | Strategie | 2026-12-11 | 01/2027 | Entwurf |
+| AT | BILLA | BILLA plant 20 weitere Kaufleute-Märkte für 2027 | Investition & Expansion | 2026-12-10 | 01/2027 | veröffentlicht |
+| AT | SPAR | SPAR schließt weiteren Ausbau der Ebergassing-Logistik ab | Investition & Expansion | 2026-12-18 | 01/2027 | veröffentlicht |
+| AT | BILLA | BILLA PLUS holt bei Greenpeace Platz 1 für Bio-Backbox-Sortiment | Strategie | 2026-12-28 | 01/2027 | veröffentlicht |
+| AT | Hofer | Hofer betreibt bereits in über 30 Filialen neue SB-Kassen | Format & Fläche | 2026-12-18 | 01/2027 | veröffentlicht |
+| CH | Migros | Migros verkauft Mehrheit an Grossbäckerei Hug an Hug-Gruppe zurück | Investition & Expansion | 2026-12-19 | 01/2027 | veröffentlicht |
+| CH | Migros | Migros tritt Anfang 2027 der Einkaufsallianz Everest um Edeka bei | Strategie | 2026-12-23 | 01/2027 | veröffentlicht |
+| CH | Migros | Migros stellt 2027 den Preis an erste Stelle | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Coop | Coop kündigt weitere Preissenkungen für 2027 an | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Aldi | Aldi Suisse verschärft Tiefpreiskurs für das Jahr 2027 | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Lidl | Lidl Schweiz plant nächste Preissenkungsrunde für Januar 2027 | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Aldi | Aldi verpflichtet sich zur Förderung pflanzlicher Proteine | Strategie | 2026-12-16 | 01/2027 | veröffentlicht |
+| CZ | Penny | Penny eröffnet im Dezember sechs neue Märkte | Investition & Expansion | 2026-12-18 | 01/2027 | veröffentlicht |
+| CZ | BILLA | BILLA rollt neues Filialkonzept mit Aufbackgebäck weiter aus | Investition & Expansion | 2026-12-09 | 01/2027 | veröffentlicht |
+| DE | REWE | REWE richtet Feneberg-Übernahme nach Kartellbedenken neu aus | Investition & Expansion | 2026-12-15 | 01/2027 | veröffentlicht |
+| DE | Edeka | Edeka gibt Herzberger Bäckerei ab und bleibt Großkunde | Lieferkette | 2026-12-14 | 01/2027 | veröffentlicht |
+| DE | Netto Marken-Discount | Netto rollt Alnatura 2027 bundesweit aus | Strategie | 2026-12-03 | 01/2027 | veröffentlicht |
+| DE | Lidl | Schwarz Produktion baut TK-Logistik und Werk für 250 Mio. Euro aus | Investition & Expansion | 2026-12-16 | 01/2027 | veröffentlicht |
+| ES | Mercadona | Mercadona integriert Logifruit vollständig in den Konzern | Investition & Expansion | 2026-12-04 | 01/2027 | veröffentlicht |
+| FR | Carrefour | Carrefour Market rollt neues Frischekonzept auf 120 Märkte aus | Format & Fläche | 2026-12-06 | 01/2027 | veröffentlicht |
+| FR | Carrefour | Carrefour verlangt Yuka-Score auch von Markenartikeln | Strategie | 2026-12-09 | 01/2027 | veröffentlicht |
+| FR | Carrefour | Carrefour schließt Vierjahresabkommen mit FEEF für KMU ab | Strategie | 2026-12-08 | 01/2027 | veröffentlicht |
+| FR | E.Leclerc | E.Leclerc verlängert FEEF-Abkommen für KMU bis 2030 | Strategie | 2026-12-09 | 01/2027 | veröffentlicht |
+| HR | Tommy | Tommy schließt Börsengang ab und finanziert seine Expansion | Investition & Expansion | 2026-12-08 | 01/2027 | veröffentlicht |
+| HR | Studenac | Studenac erkennt 457,2 Mio. Euro Gläubigerforderungen an | Lieferkette | 2026-12-15 | 01/2027 | veröffentlicht |
+| HR | SPAR | Wettbewerbsbehörde AZTN prüft Lieferantenbeziehungen von Spar | Lieferkette | 2026-12-29 | 01/2027 | veröffentlicht |
+| HU | Aldi | Aldi will sein Sortiment nach dem Margenstopp wieder erweitern | Sortimentskonzept | 2026-12-04 | 01/2027 | veröffentlicht |
+| HU | Lidl | Lidl modernisiert Filialen und vergrößert die Backwarenflächen | Format & Fläche | 2026-12-16 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad bindet Eigenmarken-Lieferketten an SBTi-Ziele | Strategie | 2026-12-17 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad friert MDD-Preise für mindestens vier Monate ein | Strategie | 2026-12-18 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad baut Eigenmarken-Architektur mit Armonia und Piacersi um | Strategie | 2026-12-18 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad plant über 870 Mio. Euro Investitionen für das Jahr 2027 | Investition & Expansion | 2026-12-17 | 01/2027 | veröffentlicht |
+| RO | Kaufland | Kaufland plant für 2027 mindestens zehn neue Märkte in Rumänien | Investition & Expansion | 2026-12-27 | 01/2027 | veröffentlicht |
+| SI | Eurospin | Eurospin eröffnet im Dezember drei neue Märkte mit Backabteilung | Investition & Expansion | 2026-12-11 | 01/2027 | veröffentlicht |
+| SK | Coop Jednota | COOP Jednota baut Eigenmarken mit über 50 Neuheiten aus | Strategie | 2026-12-16 | 01/2027 | veröffentlicht |
+| SK | Lidl | Lidl nutzt Eigenmarken als Preis- und Qualitätshebel | Strategie | 2026-12-29 | 01/2027 | veröffentlicht |
+| UK | Lidl | Lidl rückt Backstation und Brotregal räumlich zusammen | Format & Fläche | 2026-12-08 | 01/2027 | veröffentlicht |
+| UK | Lidl | Lidl rollt abendliche Überschussabholung landesweit aus | Strategie | 2026-11-30 | 01/2027 | veröffentlicht |
+| UK | Marks & Spencer | M&S und Ocado bauen Food-Logistik und Schnelllieferung aus | Investition & Expansion | 2026-12-10 | 01/2027 | veröffentlicht |
+| UK | Marks & Spencer | M&S rückt bei Basisartikeln bis auf einen Penny an Tesco heran | Strategie | 2026-12-16 | 01/2027 | veröffentlicht |
+| UK | Waitrose | Waitrose baut Eigenmarken-Export auf 50 Auslandsmärkte aus | Investition & Expansion | 2026-12-07 | 01/2027 | veröffentlicht |
+| US | Walmart | Walmart beschleunigt Umbauten seiner Neighborhood Markets | Format & Fläche | 2026-12-15 | 01/2027 | veröffentlicht |
+| US | Costco | Costco steckt 489 Mio. Dollar Zollrückerstattung in Preise | Strategie | 2026-12-11 | 01/2027 | veröffentlicht |
 
 ## Verworfen
 

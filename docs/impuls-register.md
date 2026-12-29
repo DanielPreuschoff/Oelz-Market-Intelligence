@@ -254,29 +254,29 @@ Nachsuche in Fachpresse und Pressemitteilungen (`research/2027-01/import-impulse
 
 | Konzept | Radar-Typ | Erhebung | Markt | Ergebnis |
 |---|---|---|---|---|
-| Süßes Sandwich setzt auf kakaohaltiges Brioche-Brot | Rezeptur & Genuss | 2027-01 | Großbritannien | Entwurf |
-| Stollen und Dreikönigskranz verschmelzen | Saison | 2027-01 | Frankreich | Entwurf |
-| Tschechische Baguette-Kette startet in Österreich | Internationaler Vorläufer | 2027-01 | Tschechien → Österreich | Entwurf |
-| Knusperschokolade wird zur Textur für drei Gebäcke | Rezeptur & Genuss | 2027-01 | Japan | Entwurf |
-| Grobe Streusel machen weiches Gebäck kantig | Format | 2027-01 | Japan | Entwurf |
-| Focaccia-Geschmack zieht in den Bagel ein | Rezeptur & Genuss | 2027-01 | USA | Entwurf |
-| Bananenbrot wird zum glasierten Mini-Gebäck | Format | 2027-01 | USA | Entwurf |
-| „Ohne Folsäure“ wird in Großbritannien zum Verkaufsargument | Claim | 2027-01 | Großbritannien | Entwurf |
-| Chili-Marmelade trifft Erdnussbutter im Cookie | Rezeptur & Genuss | 2027-01 | Großbritannien | Entwurf |
-| Weißer Kuchen wird unfertig verkauft | Occasion | 2027-01 | Südkorea | Entwurf |
-| Croissant wird zur Zutat im Dessertbecher | Rezeptur & Genuss | 2027-01 | Großbritannien | Entwurf |
-| Geschichtete Backmischung kommt in der Klarsichtdose | Verpackung | 2027-01 | Großbritannien | Entwurf |
-| Pipette bringt den letzten Geschmack ins Gebäck | Format | 2027-01 | USA | Entwurf |
-| Weiches Brötchen erhält ein amtliches Kau-Siegel | Claim | 2027-01 | Japan | Entwurf |
-| Mehlbrühstück wird zum Verkaufsargument für Donut und Croissant | Rezeptur & Genuss | 2027-01 | Japan | Entwurf |
-| Kaugeräusche sortieren das Gebäckregal | Handel | 2027-01 | Japan | Entwurf |
-| S’more wird zum Hefering für den Valentinstag | Saison | 2027-01 | Japan | Entwurf |
-| Urgetreide und Mascarpone werten das Convenience-Brot auf | Rezeptur & Genuss | 2027-01 | Südkorea | Entwurf |
-| Toastbrot aus Reis wird als „neuer Reis“ verkauft | Rezeptur & Genuss | 2027-01 | Japan | Entwurf |
-| Zimtschnecke und Brownie werben mit Ballaststoffen aus Teff | Claim | 2027-01 | Großbritannien | Entwurf |
-| Biskuitwürfel wird zum Schneemann | Saison | 2027-01 | Großbritannien | Entwurf |
-| Neujahrsgebäck kommt mit Glückszettel | Saison | 2027-01 | Japan | Entwurf |
-| Tierbrötchen ohne Ei und Milch sind für alle Kinder gedacht | Claim | 2027-01 | Japan | Entwurf |
+| Süßes Sandwich setzt auf kakaohaltiges Brioche-Brot | Rezeptur & Genuss | 2027-01 | Großbritannien | Veröffentlicht |
+| Stollen und Dreikönigskranz verschmelzen | Saison | 2027-01 | Frankreich | Veröffentlicht |
+| Tschechische Baguette-Kette startet in Österreich | Internationaler Vorläufer | 2027-01 | Tschechien → Österreich | Veröffentlicht |
+| Knusperschokolade wird zur Textur für drei Gebäcke | Rezeptur & Genuss | 2027-01 | Japan | Veröffentlicht |
+| Grobe Streusel machen weiches Gebäck kantig | Format | 2027-01 | Japan | Veröffentlicht |
+| Focaccia-Geschmack zieht in den Bagel ein | Rezeptur & Genuss | 2027-01 | USA | Veröffentlicht |
+| Bananenbrot wird zum glasierten Mini-Gebäck | Format | 2027-01 | USA | Veröffentlicht |
+| „Ohne Folsäure“ wird in Großbritannien zum Verkaufsargument | Claim | 2027-01 | Großbritannien | Veröffentlicht |
+| Chili-Marmelade trifft Erdnussbutter im Cookie | Rezeptur & Genuss | 2027-01 | Großbritannien | Veröffentlicht |
+| Weißer Kuchen wird unfertig verkauft | Occasion | 2027-01 | Südkorea | Veröffentlicht |
+| Croissant wird zur Zutat im Dessertbecher | Rezeptur & Genuss | 2027-01 | Großbritannien | Veröffentlicht |
+| Geschichtete Backmischung kommt in der Klarsichtdose | Verpackung | 2027-01 | Großbritannien | Veröffentlicht |
+| Pipette bringt den letzten Geschmack ins Gebäck | Format | 2027-01 | USA | Veröffentlicht |
+| Weiches Brötchen erhält ein amtliches Kau-Siegel | Claim | 2027-01 | Japan | Veröffentlicht |
+| Mehlbrühstück wird zum Verkaufsargument für Donut und Croissant | Rezeptur & Genuss | 2027-01 | Japan | Veröffentlicht |
+| Kaugeräusche sortieren das Gebäckregal | Handel | 2027-01 | Japan | Veröffentlicht |
+| S’more wird zum Hefering für den Valentinstag | Saison | 2027-01 | Japan | Veröffentlicht |
+| Urgetreide und Mascarpone werten das Convenience-Brot auf | Rezeptur & Genuss | 2027-01 | Südkorea | Veröffentlicht |
+| Toastbrot aus Reis wird als „neuer Reis“ verkauft | Rezeptur & Genuss | 2027-01 | Japan | Veröffentlicht |
+| Zimtschnecke und Brownie werben mit Ballaststoffen aus Teff | Claim | 2027-01 | Großbritannien | Veröffentlicht |
+| Biskuitwürfel wird zum Schneemann | Saison | 2027-01 | Großbritannien | Veröffentlicht |
+| Neujahrsgebäck kommt mit Glückszettel | Saison | 2027-01 | Japan | Veröffentlicht |
+| Tierbrötchen ohne Ei und Milch sind für alle Kinder gedacht | Claim | 2027-01 | Japan | Veröffentlicht |
 
 ## Verworfen
 
