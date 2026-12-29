@@ -22,8 +22,8 @@ Wird beim Aufbereiten der Berichte fortgeschrieben, nicht von Hand gepflegt.
 
 | | |
 |---|---|
-| Bisherige Läufe | 5 — Probelauf 10. August 2026 (Fenster Juli/August), Lauf 31. August 2026 (Fenster August), Lauf 29./30. September 2026 (Fenster September, dazu Trend Hunter), Lauf 29. Oktober 2026 (Fenster Oktober, dazu Trend Hunter), Lauf 26. November 2026 (Fenster 1.–26. November, ChatGPT und Gemini erstmals von Claude im Browser gefahren, dazu Trend Hunter; Nachtrag 27. November über zwei Claude-Recherchen) |
-| Nächster Lauf | Ende Dezember 2026 (Fenster: 27. November bis Ende Dezember) |
+| Bisherige Läufe | 6 — Probelauf 10. August 2026 (Fenster Juli/August), Lauf 31. August 2026 (Fenster August), Lauf 29./30. September 2026 (Fenster September, dazu Trend Hunter), Lauf 29. Oktober 2026 (Fenster Oktober, dazu Trend Hunter), Lauf 26. November 2026 (Fenster 1.–26. November, ChatGPT und Gemini erstmals von Claude im Browser gefahren, dazu Trend Hunter; Nachtrag 27. November über zwei Claude-Recherchen), Lauf 29. Dezember 2026 (Fenster 27. November bis 29. Dezember, ChatGPT und Gemini, dazu Fachpresse und PR Times) |
+| Nächster Lauf | Ende Januar 2027 (Fenster: 30. Dezember bis Ende Januar) |
 
 ---
 
@@ -249,6 +249,35 @@ Belastbares gab das Fenster nicht her; aufgefüllt wurde nicht.
 | Brioche-Bun wird als Einzelteil für den Selbstbau-Burger verkauft | Handel | 2026-12 | Südkorea | Entwurf (kein öffentliches Produktbild) |
 | Convenience-Shop verkauft Bake-off-Gebäck zum Fertigbacken daheim | Handel | 2026-12 | Großbritannien | Veröffentlicht |
 
+**Lauf 29. Dezember 2026** (Fenster 27. November bis 29. Dezember): 23 Impulse, 13 aus ChatGPT und Gemini, zehn aus der
+Nachsuche in Fachpresse und Pressemitteilungen (`research/2027-01/import-impulse-2027-01.json`).
+
+| Konzept | Radar-Typ | Erhebung | Markt | Ergebnis |
+|---|---|---|---|---|
+| Süßes Sandwich setzt auf kakaohaltiges Brioche-Brot | Rezeptur & Genuss | 2027-01 | Großbritannien | Veröffentlicht |
+| Stollen und Dreikönigskranz verschmelzen | Saison | 2027-01 | Frankreich | Veröffentlicht |
+| Tschechische Baguette-Kette startet in Österreich | Internationaler Vorläufer | 2027-01 | Tschechien → Österreich | Veröffentlicht |
+| Knusperschokolade wird zur Textur für drei Gebäcke | Rezeptur & Genuss | 2027-01 | Japan | Veröffentlicht |
+| Grobe Streusel machen weiches Gebäck kantig | Format | 2027-01 | Japan | Veröffentlicht |
+| Focaccia-Geschmack zieht in den Bagel ein | Rezeptur & Genuss | 2027-01 | USA | Veröffentlicht |
+| Bananenbrot wird zum glasierten Mini-Gebäck | Format | 2027-01 | USA | Veröffentlicht |
+| „Ohne Folsäure“ wird in Großbritannien zum Verkaufsargument | Claim | 2027-01 | Großbritannien | Veröffentlicht |
+| Chili-Marmelade trifft Erdnussbutter im Cookie | Rezeptur & Genuss | 2027-01 | Großbritannien | Veröffentlicht |
+| Weißer Kuchen wird unfertig verkauft | Occasion | 2027-01 | Südkorea | Veröffentlicht |
+| Croissant wird zur Zutat im Dessertbecher | Rezeptur & Genuss | 2027-01 | Großbritannien | Veröffentlicht |
+| Geschichtete Backmischung kommt in der Klarsichtdose | Verpackung | 2027-01 | Großbritannien | Veröffentlicht |
+| Pipette bringt den letzten Geschmack ins Gebäck | Format | 2027-01 | USA | Veröffentlicht |
+| Weiches Brötchen erhält ein amtliches Kau-Siegel | Claim | 2027-01 | Japan | Veröffentlicht |
+| Mehlbrühstück wird zum Verkaufsargument für Donut und Croissant | Rezeptur & Genuss | 2027-01 | Japan | Veröffentlicht |
+| Kaugeräusche sortieren das Gebäckregal | Handel | 2027-01 | Japan | Veröffentlicht |
+| S’more wird zum Hefering für den Valentinstag | Saison | 2027-01 | Japan | Veröffentlicht |
+| Urgetreide und Mascarpone werten das Convenience-Brot auf | Rezeptur & Genuss | 2027-01 | Südkorea | Veröffentlicht |
+| Toastbrot aus Reis wird als „neuer Reis“ verkauft | Rezeptur & Genuss | 2027-01 | Japan | Veröffentlicht |
+| Zimtschnecke und Brownie werben mit Ballaststoffen aus Teff | Claim | 2027-01 | Großbritannien | Veröffentlicht |
+| Biskuitwürfel wird zum Schneemann | Saison | 2027-01 | Großbritannien | Veröffentlicht |
+| Neujahrsgebäck kommt mit Glückszettel | Saison | 2027-01 | Japan | Veröffentlicht |
+| Tierbrötchen ohne Ei und Milch sind für alle Kinder gedacht | Claim | 2027-01 | Japan | Veröffentlicht |
+
 ## Verworfen
 
 | Konzept | Erhebung | Grund |
@@ -323,3 +352,19 @@ Belastbares gab das Fenster nicht her; aufgefüllt wurde nicht.
 | M&S Toasties und Lasagne Cups, Aldi Cookie Dough Pudding, Jus-Rol Sticky Caramel Buns | 2026-12 | Varianten erfasster Konzepte bzw. Fertigteig ohne neues Konzept |
 | US-Saisonvarianten (Starbucks, Entenmann's, King's Hawaiian, Caribou, Tous les Jours, Sheetz) | 2026-12 | Geschmacks- oder Saisonvarianten |
 | Rückzug von Ballaststoff-Produkten in UK (New York Bakery Bagel, Warburtons Fibre Fix) | 2026-12 | Rückzug statt Neuheit; als Warnsignal zum Ballaststoff-Impuls gemerkt |
+| Bread Ahead eröffnet in New York | 2027-01 | Filialexpansion ohne neues Konzept |
+| Momo's Mochi, Penguin Shio Pan | 2027-01 | Mochi-Textur und Shio Pan schon erfasst |
+| I'm Donut? in Singapur | 2027-01 | Nama-Donut schon erfasst |
+| Edible Arrangements startet in UK | 2027-01 | Geschenkversender, kein neues Gebäckkonzept |
+| Myka × Grasmere Gingerbread | 2027-01 | Frozen Yoghurt, kein Gebäck |
+| Doughlicious Milk Choc Chip | 2027-01 | neue Sorte eines erfassten Fertigteig-Formats |
+| Aldi US Protein French Toast Bites | 2027-01 | kehrt nur zurück; im Oktober 2026 schon im Sortiment |
+| Super U Cookie des Rois und Pistaziengalette | 2027-01 | Meldung vom 11.11., vor dem Fenster |
+| Lidl Roscón de Reyes Golden (Spanien) | 2027-01 | im Handel seit 20.11., vor dem Fenster |
+| Picard Galettes 2027 | 2027-01 | Geschmacks- und Lizenzvarianten; Cookie-Galette ist eine Wiederkehr |
+| Harrys Rustiques, Harrys Yaourt | 2027-01 | September bzw. Juni, vor dem Fenster; Harrys gehört ins Wettbewerbsmodul |
+| Yozm Griechisch-Joghurt-Backwaren (Korea) | 2027-01 | Meldung vom 02.11., vor dem Fenster; Proteinbrote nur angekündigt |
+| Pepperidge Farm Sauerteig-Cookies | 2027-01 | Oktober, vor dem Fenster |
+| Paul Cranberry-Salbei-Zwiebel-Baguette, Black Forest Cookie, Lees Caramel Teacakes | 2027-01 | Saison- bzw. Geschmacksvarianten |
+| Peak and Stone Panettone | 2027-01 | Einzelbäckerei, kein neues Konzept |
+| McVitie's Ostereier mit Keksen | 2027-01 | Schokolade mit Keks, kein Feingebäck |

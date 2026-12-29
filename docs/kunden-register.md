@@ -19,9 +19,9 @@ Wird beim Aufbereiten der Berichte fortgeschrieben, nicht von Hand gepflegt.
 
 | | |
 |---|---|
-| Bisherige Läufe | 3 — Erstlauf 05.11.2026 (Fenster 01.01.–31.10.2026), ChatGPT + Gemini (statt Perplexity), plus Lückensuche für acht Händler: 53 Signale, 21 Kurzprofile. Erstbefüllung der 36 neuen Händler am 10.11.2026 (Lauf „11/2026 E“, Fenster ab 01.01.2026): ChatGPT, Gemini (Kais neun) und Claude-Ergänzung, 44 Berichte → 122 Signale veröffentlicht, 1 Entwurf, 36 Kurzprofile. Erster Monatslauf am 26.11.2026 (Lauf „12/2026“, Fenster 01.–26.11.2026): ChatGPT für DE, AT, CH, CZ, SK, SI, HR, RO; danach ChatGPT-Kontingent erschöpft, HU, UK, FR, IT, ES, US über Gemini, HU per Websuche belegt; Gemini zusätzlich für DE → 13 Berichte, 21 Entwürfe. Nachtrag 27.11.: Gemini als Zweitquelle für AT, CH, CZ, SK, SI, HR, RO (2 weitere) und Claude-Recherche für HU, UK, FR, IT, ES, US statt ChatGPT (4 weitere) → 27 Signale, am 27.11.2026 veröffentlicht |
+| Bisherige Läufe | 4 — Erstlauf 05.11.2026 (Fenster 01.01.–31.10.2026), ChatGPT + Gemini (statt Perplexity), plus Lückensuche für acht Händler: 53 Signale, 21 Kurzprofile. Erstbefüllung der 36 neuen Händler am 10.11.2026 (Lauf „11/2026 E“, Fenster ab 01.01.2026): ChatGPT, Gemini (Kais neun) und Claude-Ergänzung, 44 Berichte → 122 Signale veröffentlicht, 1 Entwurf, 36 Kurzprofile. Erster Monatslauf am 26.11.2026 (Lauf „12/2026“, Fenster 01.–26.11.2026): ChatGPT für DE, AT, CH, CZ, SK, SI, HR, RO; danach ChatGPT-Kontingent erschöpft, HU, UK, FR, IT, ES, US über Gemini, HU per Websuche belegt; Gemini zusätzlich für DE → 13 Berichte, 21 Entwürfe. Nachtrag 27.11.: Gemini als Zweitquelle für AT, CH, CZ, SK, SI, HR, RO (2 weitere) und Claude-Recherche für HU, UK, FR, IT, ES, US statt ChatGPT (4 weitere) → 27 Signale, am 27.11.2026 veröffentlicht. Zweiter Monatslauf am 29.12.2026 (Lauf „01/2027“, Fenster 27.11.–29.12.2026): ChatGPT und Gemini für alle 14 Länder → 42 Signale |
 | Händler | 57 in 14 Ländern — Export (Spec §3), seit 27.10.2026 die Inlandskunden aus Simons Mail, seit 06.11.2026 neun aus Kais Liste (Migration 020), seit 10.11.2026 Simons A-Kunden im Export (Migration 021, 27 neu, Ungarn als neues Land, Erstbefüllung am 10.11.2026) |
-| Nächster Lauf | Ende Dezember 2026, Fenster 27.11.–Ende Dezember; wieder ChatGPT + Gemini je Land |
+| Nächster Lauf | Ende Januar 2027, Fenster 30.12.–Ende Januar; wieder ChatGPT + Gemini je Land |
 
 ## Händler
 
@@ -304,6 +304,48 @@ seiner Liste. Weiter offen:
 | US | Walmart | Walmart bindet über 2.700 Restaurants in Express-Lieferung ein | Strategie | 2026-11-19 | 12/2026 | veröffentlicht |
 | US | Walmart | Walmart nutzt Zollrückerstattungen für 7.700 Preis-Rollbacks | Strategie | 2026-11-19 | 12/2026 | veröffentlicht |
 | US | Walmart | Walmart baut Drohnenlieferung mit Zipline auf 300 Standorte aus | Investition & Expansion | 2026-11-06 | 12/2026 | veröffentlicht |
+| AT | BILLA | BILLA plant 20 weitere Kaufleute-Märkte für 2027 | Investition & Expansion | 2026-12-10 | 01/2027 | veröffentlicht |
+| AT | SPAR | SPAR schließt weiteren Ausbau der Ebergassing-Logistik ab | Investition & Expansion | 2026-12-18 | 01/2027 | veröffentlicht |
+| AT | BILLA | BILLA PLUS holt bei Greenpeace Platz 1 für Bio-Backbox-Sortiment | Strategie | 2026-12-28 | 01/2027 | veröffentlicht |
+| AT | Hofer | Hofer betreibt bereits in über 30 Filialen neue SB-Kassen | Format & Fläche | 2026-12-18 | 01/2027 | veröffentlicht |
+| CH | Migros | Migros verkauft Mehrheit an Grossbäckerei Hug an Hug-Gruppe zurück | Investition & Expansion | 2026-12-19 | 01/2027 | veröffentlicht |
+| CH | Migros | Migros tritt Anfang 2027 der Einkaufsallianz Everest um Edeka bei | Strategie | 2026-12-23 | 01/2027 | veröffentlicht |
+| CH | Migros | Migros stellt 2027 den Preis an erste Stelle | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Coop | Coop kündigt weitere Preissenkungen für 2027 an | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Aldi | Aldi Suisse verschärft Tiefpreiskurs für das Jahr 2027 | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Lidl | Lidl Schweiz plant nächste Preissenkungsrunde für Januar 2027 | Strategie | 2026-12-25 | 01/2027 | veröffentlicht |
+| CH | Aldi | Aldi verpflichtet sich zur Förderung pflanzlicher Proteine | Strategie | 2026-12-16 | 01/2027 | veröffentlicht |
+| CZ | Penny | Penny eröffnet im Dezember sechs neue Märkte | Investition & Expansion | 2026-12-18 | 01/2027 | veröffentlicht |
+| CZ | BILLA | BILLA rollt neues Filialkonzept mit Aufbackgebäck weiter aus | Investition & Expansion | 2026-12-09 | 01/2027 | veröffentlicht |
+| DE | REWE | REWE richtet Feneberg-Übernahme nach Kartellbedenken neu aus | Investition & Expansion | 2026-12-15 | 01/2027 | veröffentlicht |
+| DE | Edeka | Edeka gibt Herzberger Bäckerei ab und bleibt Großkunde | Lieferkette | 2026-12-14 | 01/2027 | veröffentlicht |
+| DE | Netto Marken-Discount | Netto rollt Alnatura 2027 bundesweit aus | Strategie | 2026-12-03 | 01/2027 | veröffentlicht |
+| DE | Lidl | Schwarz Produktion baut TK-Logistik und Werk für 250 Mio. Euro aus | Investition & Expansion | 2026-12-16 | 01/2027 | veröffentlicht |
+| ES | Mercadona | Mercadona integriert Logifruit vollständig in den Konzern | Investition & Expansion | 2026-12-04 | 01/2027 | veröffentlicht |
+| FR | Carrefour | Carrefour Market rollt neues Frischekonzept auf 120 Märkte aus | Format & Fläche | 2026-12-06 | 01/2027 | veröffentlicht |
+| FR | Carrefour | Carrefour verlangt Yuka-Score auch von Markenartikeln | Strategie | 2026-12-09 | 01/2027 | veröffentlicht |
+| FR | Carrefour | Carrefour schließt Vierjahresabkommen mit FEEF für KMU ab | Strategie | 2026-12-08 | 01/2027 | veröffentlicht |
+| FR | E.Leclerc | E.Leclerc verlängert FEEF-Abkommen für KMU bis 2030 | Strategie | 2026-12-09 | 01/2027 | veröffentlicht |
+| HR | Tommy | Tommy schließt Börsengang ab und finanziert seine Expansion | Investition & Expansion | 2026-12-08 | 01/2027 | veröffentlicht |
+| HR | Studenac | Studenac erkennt 457,2 Mio. Euro Gläubigerforderungen an | Lieferkette | 2026-12-15 | 01/2027 | veröffentlicht |
+| HR | SPAR | Wettbewerbsbehörde AZTN prüft Lieferantenbeziehungen von Spar | Lieferkette | 2026-12-29 | 01/2027 | veröffentlicht |
+| HU | Aldi | Aldi will sein Sortiment nach dem Margenstopp wieder erweitern | Sortimentskonzept | 2026-12-04 | 01/2027 | veröffentlicht |
+| HU | Lidl | Lidl modernisiert Filialen und vergrößert die Backwarenflächen | Format & Fläche | 2026-12-16 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad bindet Eigenmarken-Lieferketten an SBTi-Ziele | Strategie | 2026-12-17 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad friert MDD-Preise für mindestens vier Monate ein | Strategie | 2026-12-18 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad baut Eigenmarken-Architektur mit Armonia und Piacersi um | Strategie | 2026-12-18 | 01/2027 | veröffentlicht |
+| IT | Conad | Conad plant über 870 Mio. Euro Investitionen für das Jahr 2027 | Investition & Expansion | 2026-12-17 | 01/2027 | veröffentlicht |
+| RO | Kaufland | Kaufland plant für 2027 mindestens zehn neue Märkte in Rumänien | Investition & Expansion | 2026-12-27 | 01/2027 | veröffentlicht |
+| SI | Eurospin | Eurospin eröffnet im Dezember drei neue Märkte mit Backabteilung | Investition & Expansion | 2026-12-11 | 01/2027 | veröffentlicht |
+| SK | Coop Jednota | COOP Jednota baut Eigenmarken mit über 50 Neuheiten aus | Strategie | 2026-12-16 | 01/2027 | veröffentlicht |
+| SK | Lidl | Lidl nutzt Eigenmarken als Preis- und Qualitätshebel | Strategie | 2026-12-29 | 01/2027 | veröffentlicht |
+| UK | Lidl | Lidl rückt Backstation und Brotregal räumlich zusammen | Format & Fläche | 2026-12-08 | 01/2027 | veröffentlicht |
+| UK | Lidl | Lidl rollt abendliche Überschussabholung landesweit aus | Strategie | 2026-11-30 | 01/2027 | veröffentlicht |
+| UK | Marks & Spencer | M&S und Ocado bauen Food-Logistik und Schnelllieferung aus | Investition & Expansion | 2026-12-10 | 01/2027 | veröffentlicht |
+| UK | Marks & Spencer | M&S rückt bei Basisartikeln bis auf einen Penny an Tesco heran | Strategie | 2026-12-16 | 01/2027 | veröffentlicht |
+| UK | Waitrose | Waitrose baut Eigenmarken-Export auf 50 Auslandsmärkte aus | Investition & Expansion | 2026-12-07 | 01/2027 | veröffentlicht |
+| US | Walmart | Walmart beschleunigt Umbauten seiner Neighborhood Markets | Format & Fläche | 2026-12-15 | 01/2027 | veröffentlicht |
+| US | Costco | Costco steckt 489 Mio. Dollar Zollrückerstattung in Preise | Strategie | 2026-12-11 | 01/2027 | veröffentlicht |
 
 ## Verworfen
 
@@ -358,3 +400,11 @@ seiner Liste. Weiter offen:
 | FR | E.Leclerc | Marie-Blachère-Foodcourt an einer Autobahnraststätte; Eurelec-Bußgeld 33,5 Mio. € | 11/2026 E | einzelner Standort bzw. Strafe ohne Richtungsentscheid |
 | HU | Aldi | Dementi eines Marktaustritts, 189. Filiale geplant (Gemini) | 12/2026 | nicht belegbar, keine Quelle auffindbar |
 | DE | REWE | Sechs weitere Tegut-Märkte (Gemini) | 12/2026 | Dublette zum ChatGPT-Fund, beim Upload übersprungen |
+| SI | Mercator | Rückruf tiefgekühlter Kaisersemmeln von Don Don | 01/2027 | einzelner Rückruf ohne Richtungsaussage; steht im Wettbewerbsradar bei Bimbo |
+| SK | Lidl | Strategie „Vedomá výživa“ | 01/2027 | allgemeine Leitlinie ohne neuen Anlass und ohne Backwarenbezug |
+| SK | Kaufland | 90. Filiale in der Slowakei | 01/2027 | Einzelfiliale |
+| HU | Aldi | Preisgarantie nach dem Margenstopp (Gemini) | 01/2027 | Preisaktion; die Sortimentsaussage steht im Signal vom 04.12. |
+| FR | Carrefour | Logistikvertrag mit FM Logistic um vier Jahre verlängert | 01/2027 | Vertragsverlängerung an einem Standort |
+| US | Costco | Ausbau der Verteilzentren (TheStreet) | 01/2027 | allgemeine CEO-Aussage ohne konkreten Beschluss |
+| US | Walmart | Lebensmittelbestellungen über KI-Assistent Sparky | 01/2027 | ohne Backwarenbezug |
+| DE | Edeka | Herzberger-Verkauf (Lebensmittel Zeitung) | 01/2027 | Dublette zum erfassten Herzberger-Signal |
