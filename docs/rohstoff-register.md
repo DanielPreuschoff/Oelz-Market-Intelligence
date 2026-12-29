@@ -21,8 +21,8 @@ fällt beim Durchsehen auf.
 
 | | |
 |---|---|
-| Bisherige Explorationsläufe | 4 |
-| Nächste Linse | **5 — Angrenzende Kategorien** |
+| Bisherige Explorationsläufe | 5 |
+| Nächste Linse | **1 — Verfahren und Prozesstechnik** (zweite Runde) |
 
 Die Linse rotiert nach Zahl der Läufe, nicht nach Kalendermonat — ein ausgefallener Monat
 verschiebt die Reihenfolge dadurch nicht. Reihenfolge siehe
@@ -58,6 +58,9 @@ Vierter Explorationslauf (26.11.2026, Linse 4 „Frühphase“, Zeitraum 1. Janu
 Linse zum ersten Mal lief): ChatGPT (6 Signale) und Gemini (Fließtext ohne Links, Ausschlussliste ignoriert —
 Funde per Websuche belegt) → **9 Signale**, am 27.11.2026 veröffentlicht (`research/2026-12/import-rohstoffe-2026-12.json`,
 Sichtung in `research/2026-12/SICHTUNGSLISTE-ROHSTOFF.md`). Zya und MicroLub fanden beide Dienste.
+
+Fünfter Explorationslauf (29.12.2026, Linse 5 „Angrenzende Kategorien“, zum ersten Mal): ChatGPT und Gemini →
+**6 Signale** (`research/2027-01/import-rohstoffe-2027-01.json`).
 
 | Gegenstand | Art | Erhebung | Funktionen | Ergebnis |
 |---|---|---|---|---|
@@ -220,6 +223,17 @@ Sichtung in `research/2026-12/SICHTUNGSLISTE-ROHSTOFF.md`). Zya und MicroLub fan
 | Neggst, pflanzliches Ei (Übernahme durch Greenforce) | Ingredient | 2026-12 | — | verworfen: Übernahme ohne neuen Befund zur Backfähigkeit |
 | Kokumesan / Kokumi-Peptide (Ferm Labs) | Ingredient | 2026-12 | — | wartet auf Funktion: Aroma |
 | Ohmsches Backen, Radiofrequenz-Erhitzung, Kaltplasma nach dem Backen | Verfahren | 2026-12 | — | verworfen: Reviews und Forschung ohne Frühphasen-Ereignis |
+| Thermostabile Popping Bobas von Zentis | Ingredient | 2027-01 | Textur & Mundgefühl, Prozessstabilität | Entwurf |
+| PuraMYL 440 von Avebe | Ingredient | 2027-01 | Prozessstabilität, Textur & Mundgefühl, Clean Label | Entwurf |
+| ILLEXAO EN 10 von AAK | Ingredient | 2027-01 | Rohstoffersatz, Prozessstabilität, Textur & Mundgefühl | Entwurf |
+| Creamilux von Nourish Ingredients | Ingredient | 2027-01 | Rohstoffersatz, Textur & Mundgefühl | Entwurf |
+| Eficacia Advanced von Nexira | Ingredient | 2027-01 | Clean Label, Prozessstabilität | Entwurf |
+| Andfoods Whip | Ingredient | 2027-01 | Textur & Mundgefühl, Rohstoffersatz | Entwurf |
+| TasteNrich Harmony KOKU, Kokumi-Zutat (CJ BIO) | Ingredient | 2027-01 | — | verworfen: für herzhafte Rezepturen entwickelt; wäre außerdem ein Fall für „Aroma“ |
+| Vertis TVP mit ModulaSENSE (dsm-firmenich) | Ingredient | 2027-01 | — | verworfen: texturiertes Erbsenprotein, zu weit weg von Feingebäck |
+| NextCoa, kakaofreie Alternative (Voyage Foods / Cargill) | Ingredient | 2027-01 | — | verworfen: bisher nur in den USA verfügbar |
+| Flavourcode (Barry Callebaut) | Ingredient | 2027-01 | — | wartet auf Funktion: Aroma |
+| MWHI-Blaulichtsystem von Spectral Blue | Technologie | 2027-01 | — | wartet auf Funktion: Anlagenhygiene |
 
 **Ergebnis** ist einer von:
 `veröffentlicht` · `Entwurf` · `verworfen: <Grund>` · `wartet auf Funktion: <welche>`
@@ -244,6 +258,9 @@ weitere Funktionen: Färbung (Algenblau) und Aroma (Hesperetin-DHC) — je ein F
 **Nachtrag (26.11.2026):** Linse 4 brachte vor allem Rohstoffersatz für Fett und Kakao (Perfat Soft, Sun Bear,
 Savor × AAK, Nukoko/Döhler). Aroma fehlt zum zweiten Mal als Funktion (Hesperetin-DHC im Oktober, Kokumi jetzt) —
 beim nächsten Fund ist eine neunte Funktion „Aroma“ zu entscheiden.
+
+**Nachtrag (29.12.2026):** Mit Flavourcode (Kakaoaromen) liegt der dritte Aroma-Fund in Folge vor.
+Die neunte Funktion „Aroma“ ist damit zur Entscheidung fällig.
 
 ---
 
